@@ -56,6 +56,22 @@ It's an old privacy trick. whoknows just makes it actually usable.
 
 ---
 
+## Demo
+
+📸 Hero video + popup screenshots: see [`docs/RECORDING.md`](docs/RECORDING.md) for the 10-min recording recipe.
+
+<!-- After recording, replace the line above with:
+<div align="center">
+<video src="docs/assets/hero-demo.mp4" controls width="720" muted autoplay loop></video>
+<br><br>
+<img src="docs/assets/popup-aliases.png" width="280" alt="Alias list">
+<img src="docs/assets/popup-settings.png" width="280" alt="Settings">
+<img src="docs/assets/popup-trace.png" width="280" alt="Trace an email">
+</div>
+-->
+
+---
+
 ## How it works (90 seconds)
 
 ```
