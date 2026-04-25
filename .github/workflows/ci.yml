@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: node scripts/make-icons.mjs
+      - run: npm run build
+
+      - name: Privacy audit (no network calls in src)
+        run: |
+          if grep -rE 'fetch\(|XMLHttpRequest|new Image|http://|https://' src/ \
+              | grep -vE '://schemas\.|://www\.w3\.org|// http' ; then
+            echo "Found a network reference in src/. Bail."
+            exit 1
+          fi
+
+      - name: Upload extension build
+        uses: actions/upload-artifact@v4
+        with:
+          name: whoknows-extension
+          path: dist

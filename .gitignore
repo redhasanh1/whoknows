@@ -1,0 +1,19 @@
+node_modules
+dist
+*.local
+.env
+.env.local
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+*.log
+coverage
+
+# tsc -b emit artifacts (we use tsc only for type-checking, not to emit)
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+vite.config.d.ts
+vite.config.js
+vite.config.js.map
+
