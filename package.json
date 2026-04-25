@@ -7,6 +7,7 @@
   "scripts": {
     "dev": "node scripts/build.mjs --watch",
     "build": "tsc -b && node scripts/make-icons.mjs && node scripts/build.mjs",
+    "pack": "node scripts/pack.mjs",
     "lint": "eslint . --ext .ts,.tsx",
     "test": "vitest run",
     "test:watch": "vitest"

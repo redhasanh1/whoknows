@@ -1,5 +1,6 @@
 node_modules
 dist
+whoknows.zip
 *.local
 .env
 .env.local
